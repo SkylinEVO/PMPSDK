@@ -1,5 +1,4 @@
 # PMPSDK
-
 1.基于Handler机制和UncaughtExceptionHandler实现的Android异常监控SDK。
 
 2.可根据需求对特定操作的性能进行采集，指示应用运行效率，提供优化方向。
